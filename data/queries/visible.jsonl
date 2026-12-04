@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid": "s001", "query": "MSSE application fee", "user_role": "student", "relevant": ["IIT-2026-090"], "slice": "english"}
+{"qid": "s002", "query": "SPL-3 demo video submission deadline", "user_role": "student", "relevant": ["IIT-2026-112"], "slice": "english"}
+{"qid": "s003", "query": "course registration kobe shesh", "user_role": "student", "relevant": ["IIT-2026-115"], "slice": "banglish"}
+{"qid": "s004", "query": "কোর্স নিবন্ধনের শেষ তারিখ", "user_role": "student", "relevant": ["IIT-2026-115"], "slice": "bangla"}
+{"qid": "s005", "query": "uttara bus koyta e chare", "user_role": "student", "relevant": ["IIT-2026-103"], "slice": "banglish"}
+{"qid": "s006", "query": "CSE 4116 final exam date", "user_role": "student", "relevant": ["IIT-2026-130"], "slice": "course_code"}
+{"qid": "s007", "query": "what is due on 6 December", "user_role": "student", "relevant": ["IIT-2026-112"], "slice": "date"}
+{"qid": "s008", "query": "লাইব্রেরির বই দেরিতে ফেরত দিলে জরিমানা", "user_role": "student", "relevant": ["IIT-2026-098"], "slice": "bangla→english"}
+{"qid": "s009", "query": "IEEE citation style for thesis report", "user_role": "student", "relevant": ["IIT-2026-118"], "slice": "english"}
+{"qid": "s010", "query": "when do classes resume after winter vacation", "user_role": "student", "relevant": ["IIT-2026-122"], "slice": "english→bangla"}

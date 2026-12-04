@@ -5,7 +5,7 @@ Re-measure and update it when you change the config on purpose (decision D6).
 """
 from retrieval.metrics import evaluate, load_queries
 
-BASELINE, MARGIN = 0.756, 0.02
+BASELINE, MARGIN = 0.909, 0.02
 
 
 def test_recall_at_10_gate(retriever):

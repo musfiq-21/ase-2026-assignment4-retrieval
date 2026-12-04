@@ -2,10 +2,10 @@
 #   python -m retrieval.report --set tokenizer=stem --compare baseline
 # then write your final choices here.
 
-tokenizer: split        # D1  split | words | stem | ngrams
-chunker: whole          # D2  whole | heading
-add_title: false        # D2  true = put the notice title and date on every chunk
-retriever: bm25         # D3  bm25 | dense | hybrid
+tokenizer: stem         # D1  split | words | stem | ngrams
+chunker: heading        # D2  whole | heading
+add_title: true         # D2  true = put the notice title and date on every chunk
+retriever: hybrid       # D3  bm25 | dense | hybrid
 drop_superseded: false  # D4  true = hide notices that a newer notice replaces
 
 # You do not need to change anything below this line.

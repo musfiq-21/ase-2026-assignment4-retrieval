@@ -27,3 +27,10 @@ def test_bangla_slice_does_not_get_worse(retriever):
     MIN = 0.90
     bangla = [q for q in load_queries("visible.jsonl") if q["slice"] == "bangla"]
     assert evaluate(retriever, bangla, k=10).recall >= MIN
+
+
+# 4. My test (D4): IIT-2026-117 replaces only the CSE 4115 line of IIT-2026-088.
+#    The other 7th-semester midterm dates still live only in 088, so it must stay findable.
+def test_partly_replaced_midterm_schedule_still_found_for_other_courses(retriever):
+    top10 = [h["doc_id"] for h in retriever.search("CSE 4103 midterm date", user_role="student", k=10)]
+    assert "IIT-2026-088" in top10
