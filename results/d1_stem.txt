@@ -1,0 +1,42 @@
+settings: tokenizer=stem chunker=whole add_title=false retriever=bm25 drop_superseded=false
+questions 50   Recall@10 0.77 (+0.01)   MRR 0.67 (-0.00)   no-answer 0.20 (-0.40)   stale 0.04 (-0.02)   0.1 ms/query
+
+slice              n          recall             MRR
+bangla             6    1.00 (+0.00)    0.83 (+0.00)
+bangla→english     6    0.00 (+0.00)    0.00 (+0.00)
+banglish           5    0.60 (+0.00)    0.50 (+0.00)
+course_code        5    1.00 (+0.00)    0.77 (+0.00)
+date               5    0.50 (+0.10)    0.29 (+0.02)
+english            8    1.00 (+0.00)    1.00 (+0.00)
+permission         3    1.00 (+0.00)    1.00 (+0.00)
+stale              3    1.00 (+0.00)    1.00 (+0.00)
+table              4    1.00 (+0.00)    0.81 (-0.06)
+
+recall = share of questions whose notice is in the top 10.  MRR = how near the top (1.0 = always first).
+no-answer = share of no-answer questions where search returned nothing.  stale = an old, replaced notice came first.
+
+misses:
+  q015  বৃত্তির আবেদনের শেষ তারিখ
+      want ['IIT-2026-131']  got ['IIT-2026-105', 'IIT-2026-001', 'IIT-2026-012']
+  q016  সেমিস্টার ফি কত টাকা
+      want ['IIT-2026-102']  got ['IIT-2026-001', 'IIT-2026-012', 'IIT-2026-021']
+  q017  মেশিন লার্নিং মেকআপ ক্লাস
+      want ['IIT-2026-114']  got ['IIT-2026-009', 'IIT-2026-034', 'IIT-2026-070']
+  q018  এমএসএসই ভর্তি
+      want ['IIT-2026-090']  got []
+  q019  ইন্টার্নশিপ কবে শুরু
+      want ['IIT-2026-100']  got []
+  q020  ৬ষ্ঠ সেমিস্টারের ফলাফল প্রকাশ
+      want ['IIT-2026-110']  got []
+  q023  scholarship er last date kobe
+      want ['IIT-2026-131']  got ['IIT-2026-035', 'IIT-2026-057', 'IIT-2026-067']
+  q024  bijoy dibosh e chuti ache
+      want ['IIT-2026-120']  got []
+  q032  what happens on 16 December
+      want ['IIT-2026-120']  got ['IIT-2026-058', 'IIT-2026-147', 'IIT-2026-158']
+  q033  deadlines on 10 December 2026
+      want ['IIT-2026-102', 'IIT-2026-107']  got ['IIT-2026-114', 'IIT-2026-088', 'IIT-2026-112']
+  q036  hall application deadline 7 December
+      want ['IIT-2026-105']  got ['IIT-2026-090', 'IIT-2026-057', 'IIT-2026-070']
+
+saved to results/d1_stem.json

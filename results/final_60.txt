@@ -1,0 +1,31 @@
+settings: tokenizer=stem chunker=heading add_title=true retriever=hybrid drop_superseded=false
+questions 60   Recall@10 0.91 (+0.15)   MRR 0.78 (+0.11)   no-answer 0.00 (-0.60)   stale 0.09 (+0.02)   13.7 ms/query
+
+slice              n          recall             MRR
+bangla             7    1.00 (+0.00)    1.00 (+0.17)
+bangla→english     7    0.57 (+0.57)    0.37 (+0.37)
+banglish           7    0.71 (+0.11)    0.64 (+0.14)
+course_code        6    1.00 (+0.00)    0.92 (+0.15)
+date               6    1.00 (+0.60)    0.58 (+0.31)
+english           11    1.00 (+0.00)    1.00 (+0.00)
+english→bangla     1            1.00            0.17
+permission         3    1.00 (+0.00)    1.00 (+0.00)
+stale              3    1.00 (+0.00)    0.73 (-0.27)
+table              4    1.00 (+0.00)    0.83 (-0.04)
+
+recall = share of questions whose notice is in the top 10.  MRR = how near the top (1.0 = always first).
+no-answer = share of no-answer questions where search returned nothing.  stale = an old, replaced notice came first.
+
+misses:
+  q015  বৃত্তির আবেদনের শেষ তারিখ
+      want ['IIT-2026-131']  got ['IIT-2026-105', 'IIT-2026-001', 'IIT-2026-064']
+  q016  সেমিস্টার ফি কত টাকা
+      want ['IIT-2026-102']  got ['IIT-2026-001', 'IIT-2026-039', 'IIT-2026-021']
+  q017  মেশিন লার্নিং মেকআপ ক্লাস
+      want ['IIT-2026-114']  got ['IIT-2026-128', 'IIT-2026-070', 'IIT-2026-009']
+  q024  bijoy dibosh e chuti ache
+      want ['IIT-2026-120']  got ['IIT-2026-155', 'IIT-2026-168', 'IIT-2026-051']
+  s003  course registration kobe shesh
+      want ['IIT-2026-115']  got ['IIT-2026-109', 'IIT-2026-066', 'IIT-2026-145']
+
+saved to results/final_60.json

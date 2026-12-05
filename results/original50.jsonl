@@ -1,0 +1,50 @@
+{"qid": "q001", "query": "when is the MSSE admission test", "user_role": "student", "relevant": ["IIT-2026-090"], "slice": "english"}
+{"qid": "q002", "query": "seminar on LLM agents", "user_role": "student", "relevant": ["IIT-2026-108"], "slice": "english"}
+{"qid": "q003", "query": "how to apply for re-evaluation of answer scripts", "user_role": "student", "relevant": ["IIT-2026-110"], "slice": "english"}
+{"qid": "q004", "query": "SPL-3 final defence date", "user_role": "student", "relevant": ["IIT-2026-112"], "slice": "english"}
+{"qid": "q005", "query": "internship report deadline 8th semester", "user_role": "student", "relevant": ["IIT-2026-100"], "slice": "english"}
+{"qid": "q006", "query": "plagiarism limit for project report", "user_role": "student", "relevant": ["IIT-2026-118"], "slice": "english"}
+{"qid": "q007", "query": "overdue library book fine", "user_role": "student", "relevant": ["IIT-2026-098"], "slice": "english"}
+{"qid": "q008", "query": "need-based stipend payment selected students", "user_role": "student", "relevant": ["IIT-2026-086"], "slice": "english"}
+{"qid": "q009", "query": "বিজয় দিবসের ছুটিতে অফিস খোলা থাকবে", "user_role": "student", "relevant": ["IIT-2026-120"], "slice": "bangla"}
+{"qid": "q010", "query": "শীতের ছুটি কবে শুরু", "user_role": "student", "relevant": ["IIT-2026-122"], "slice": "bangla"}
+{"qid": "q011", "query": "হলের সিটের জন্য আবেদন", "user_role": "student", "relevant": ["IIT-2026-105"], "slice": "bangla"}
+{"qid": "q012", "query": "পরীক্ষার হলে মোবাইল ফোন নেওয়া যাবে", "user_role": "student", "relevant": ["IIT-2026-093"], "slice": "bangla"}
+{"qid": "q013", "query": "আইডি কার্ড নবায়ন করতে কত টাকা লাগে", "user_role": "student", "relevant": ["IIT-2026-107"], "slice": "bangla"}
+{"qid": "q014", "query": "মিরপুরের বাস কয়টায় ছাড়ে", "user_role": "student", "relevant": ["IIT-2026-103"], "slice": "bangla"}
+{"qid": "q015", "query": "বৃত্তির আবেদনের শেষ তারিখ", "user_role": "student", "relevant": ["IIT-2026-131"], "slice": "bangla→english"}
+{"qid": "q016", "query": "সেমিস্টার ফি কত টাকা", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "bangla→english"}
+{"qid": "q017", "query": "মেশিন লার্নিং মেকআপ ক্লাস", "user_role": "student", "relevant": ["IIT-2026-114"], "slice": "bangla→english"}
+{"qid": "q018", "query": "এমএসএসই ভর্তি", "user_role": "student", "relevant": ["IIT-2026-090"], "slice": "bangla→english"}
+{"qid": "q019", "query": "ইন্টার্নশিপ কবে শুরু", "user_role": "student", "relevant": ["IIT-2026-100"], "slice": "bangla→english"}
+{"qid": "q020", "query": "৬ষ্ঠ সেমিস্টারের ফলাফল প্রকাশ", "user_role": "student", "relevant": ["IIT-2026-110"], "slice": "bangla→english"}
+{"qid": "q021", "query": "midterm kobe CSE 4115", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "banglish"}
+{"qid": "q022", "query": "semester fee koto taka", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "banglish"}
+{"qid": "q023", "query": "scholarship er last date kobe", "user_role": "student", "relevant": ["IIT-2026-131"], "slice": "banglish"}
+{"qid": "q024", "query": "bijoy dibosh e chuti ache", "user_role": "student", "relevant": ["IIT-2026-120"], "slice": "banglish"}
+{"qid": "q025", "query": "CSE 4116 lab kon room e", "user_role": "student", "relevant": ["IIT-2026-096"], "slice": "banglish"}
+{"qid": "q026", "query": "CSE 4116 lab assessment", "user_role": "student", "relevant": ["IIT-2026-096"], "slice": "course_code"}
+{"qid": "q027", "query": "CSE 4101 makeup class", "user_role": "student", "relevant": ["IIT-2026-114"], "slice": "course_code"}
+{"qid": "q028", "query": "CSE 4103 final exam date", "user_role": "student", "relevant": ["IIT-2026-130"], "slice": "course_code"}
+{"qid": "q029", "query": "CSE4115 midterm room", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "course_code"}
+{"qid": "q030", "query": "cse 4116 room change", "user_role": "student", "relevant": ["IIT-2026-096", "IIT-2026-091"], "slice": "course_code"}
+{"qid": "q031", "query": "CSE 4101 midterm date", "user_role": "student", "relevant": ["IIT-2026-088"], "slice": "stale"}
+{"qid": "q032", "query": "what happens on 16 December", "user_role": "student", "relevant": ["IIT-2026-120"], "slice": "date"}
+{"qid": "q033", "query": "deadlines on 10 December 2026", "user_role": "student", "relevant": ["IIT-2026-102", "IIT-2026-107"], "slice": "date"}
+{"qid": "q034", "query": "exam on 15 December", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "date"}
+{"qid": "q035", "query": "events on 3 December", "user_role": "student", "relevant": ["IIT-2026-108"], "slice": "date"}
+{"qid": "q036", "query": "hall application deadline 7 December", "user_role": "student", "relevant": ["IIT-2026-105"], "slice": "date"}
+{"qid": "q037", "query": "MSSE semester 2 fee", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "table"}
+{"qid": "q038", "query": "late fee for semester fee payment", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "table"}
+{"qid": "q039", "query": "which lab is the Web Engineering Lab in", "user_role": "student", "relevant": ["IIT-2026-091"], "slice": "table"}
+{"qid": "q040", "query": "PGDSE fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "table"}
+{"qid": "q041", "query": "question paper submission deadline 7th semester", "user_role": "faculty", "relevant": ["IIT-2026-140"], "slice": "permission"}
+{"qid": "q042", "query": "academic committee meeting agenda", "user_role": "faculty", "relevant": ["IIT-2026-125"], "slice": "permission"}
+{"qid": "q043", "query": "grade submission deadline supplementary exam", "user_role": "faculty", "relevant": ["IIT-2026-127"], "slice": "permission"}
+{"qid": "q044", "query": "question paper moderation meeting", "user_role": "student", "relevant": [], "slice": "permission"}
+{"qid": "q045", "query": "hostel Wi-Fi password", "user_role": "student", "relevant": [], "slice": "no_answer"}
+{"qid": "q046", "query": "canteen menu for this week", "user_role": "student", "relevant": [], "slice": "no_answer"}
+{"qid": "q047", "query": "parking sticker for motorbikes", "user_role": "student", "relevant": [], "slice": "no_answer"}
+{"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
+{"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
+{"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}

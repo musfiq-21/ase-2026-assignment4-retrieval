@@ -1,0 +1,34 @@
+settings: tokenizer=stem chunker=heading add_title=false retriever=dense drop_superseded=false
+questions 50   Recall@10 0.86 (+0.10)   MRR 0.71 (+0.04)   no-answer 0.00 (-0.60)   stale 0.13 (+0.07)   19.1 ms/query
+
+slice              n          recall             MRR
+bangla             6    0.83 (-0.17)    0.83 (+0.00)
+bangla→english     6    0.50 (+0.50)    0.33 (+0.33)
+banglish           5    0.80 (+0.20)    0.54 (+0.04)
+course_code        5    1.00 (+0.00)    0.82 (+0.05)
+date               5    0.70 (+0.30)    0.37 (+0.10)
+english            8    1.00 (+0.00)    0.94 (-0.06)
+permission         3    1.00 (+0.00)    1.00 (+0.00)
+stale              3    1.00 (+0.00)    0.83 (-0.17)
+table              4    1.00 (+0.00)    0.88 (+0.00)
+
+recall = share of questions whose notice is in the top 10.  MRR = how near the top (1.0 = always first).
+no-answer = share of no-answer questions where search returned nothing.  stale = an old, replaced notice came first.
+
+misses:
+  q011  হলের সিটের জন্য আবেদন
+      want ['IIT-2026-105']  got ['IIT-2026-156', 'IIT-2026-196', 'IIT-2026-200']
+  q015  বৃত্তির আবেদনের শেষ তারিখ
+      want ['IIT-2026-131']  got ['IIT-2026-064', 'IIT-2026-134', 'IIT-2026-049']
+  q016  সেমিস্টার ফি কত টাকা
+      want ['IIT-2026-102']  got ['IIT-2026-064', 'IIT-2026-001', 'IIT-2026-012']
+  q019  ইন্টার্নশিপ কবে শুরু
+      want ['IIT-2026-100']  got ['IIT-2026-016', 'IIT-2026-177', 'IIT-2026-003']
+  q024  bijoy dibosh e chuti ache
+      want ['IIT-2026-120']  got ['IIT-2026-085', 'IIT-2026-141', 'IIT-2026-064']
+  q033  deadlines on 10 December 2026
+      want ['IIT-2026-102', 'IIT-2026-107']  got ['IIT-2026-130', 'IIT-2026-090', 'IIT-2026-131']
+  q035  events on 3 December
+      want ['IIT-2026-108']  got ['IIT-2026-165', 'IIT-2026-112', 'IIT-2026-164']
+
+saved to results/d3_dense.json

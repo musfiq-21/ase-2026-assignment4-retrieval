@@ -1,0 +1,86 @@
+{
+  "settings": [
+    "tokenizer=stem",
+    "chunker=heading",
+    "add_title=true",
+    "retriever=hybrid",
+    "drop_superseded=false"
+  ],
+  "all": {
+    "recall": 0.9111111111111111,
+    "mrr": 0.7691358024691358,
+    "no_answer": 0.0,
+    "stale": 0.08888888888888889
+  },
+  "ms_per_query": 13.752059739999822,
+  "by_slice": {
+    "english": {
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "stale": 0.0,
+      "n": 8
+    },
+    "bangla": {
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "stale": 0.0,
+      "n": 6
+    },
+    "bangla→english": {
+      "recall": 0.5,
+      "mrr": 0.26666666666666666,
+      "ndcg": 0.31999909664822423,
+      "stale": 0.3333333333333333,
+      "n": 6
+    },
+    "banglish": {
+      "recall": 0.8,
+      "mrr": 0.7,
+      "ndcg": 0.7261859507142916,
+      "stale": 0.0,
+      "n": 5
+    },
+    "course_code": {
+      "recall": 1.0,
+      "mrr": 0.9,
+      "ndcg": 0.9101301085439291,
+      "stale": 0.0,
+      "n": 5
+    },
+    "stale": {
+      "recall": 1.0,
+      "mrr": 0.7333333333333334,
+      "ndcg": 0.7956176024115139,
+      "stale": 0.0,
+      "n": 3
+    },
+    "date": {
+      "recall": 1.0,
+      "mrr": 0.4955555555555556,
+      "ndcg": 0.5723239160720979,
+      "stale": 0.4,
+      "n": 5
+    },
+    "table": {
+      "recall": 1.0,
+      "mrr": 0.8333333333333334,
+      "ndcg": 0.875,
+      "stale": 0.0,
+      "n": 4
+    },
+    "permission": {
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "stale": 0.0,
+      "no_answer": 0.0,
+      "n": 3
+    },
+    "no_answer": {
+      "no_answer": 0.0,
+      "n": 4
+    }
+  }
+}

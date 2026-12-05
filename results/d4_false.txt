@@ -1,0 +1,28 @@
+settings: tokenizer=stem chunker=heading add_title=true retriever=hybrid drop_superseded=false
+questions 50   Recall@10 0.91 (+0.16)   MRR 0.77 (+0.10)   no-answer 0.00 (-0.60)   stale 0.09 (+0.02)   16.1 ms/query
+
+slice              n          recall             MRR
+bangla             6    1.00 (+0.00)    1.00 (+0.17)
+bangla→english     6    0.50 (+0.50)    0.27 (+0.27)
+banglish           5    0.80 (+0.20)    0.70 (+0.20)
+course_code        5    1.00 (+0.00)    0.90 (+0.13)
+date               5    1.00 (+0.60)    0.50 (+0.23)
+english            8    1.00 (+0.00)    1.00 (+0.00)
+permission         3    1.00 (+0.00)    1.00 (+0.00)
+stale              3    1.00 (+0.00)    0.73 (-0.27)
+table              4    1.00 (+0.00)    0.83 (-0.04)
+
+recall = share of questions whose notice is in the top 10.  MRR = how near the top (1.0 = always first).
+no-answer = share of no-answer questions where search returned nothing.  stale = an old, replaced notice came first.
+
+misses:
+  q015  বৃত্তির আবেদনের শেষ তারিখ
+      want ['IIT-2026-131']  got ['IIT-2026-105', 'IIT-2026-001', 'IIT-2026-064']
+  q016  সেমিস্টার ফি কত টাকা
+      want ['IIT-2026-102']  got ['IIT-2026-001', 'IIT-2026-039', 'IIT-2026-021']
+  q017  মেশিন লার্নিং মেকআপ ক্লাস
+      want ['IIT-2026-114']  got ['IIT-2026-128', 'IIT-2026-070', 'IIT-2026-009']
+  q024  bijoy dibosh e chuti ache
+      want ['IIT-2026-120']  got ['IIT-2026-155', 'IIT-2026-168', 'IIT-2026-051']
+
+saved to results/d4_false.json
