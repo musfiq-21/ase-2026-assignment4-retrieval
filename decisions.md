@@ -1,10 +1,8 @@
 # Decision record
 
-Name:
-Roll:
-Repository URL:
-
-> DRAFT: the numbers below are measured. The "Because" / "What it costs" text is a starting point; rewrite it in your own words before submitting.
+Name: Md Musfiqur Rahman Shishir
+Roll: 1521
+Repository URL: https://github.com/musfiq-21/ase-2026-assignment4-retrieval
 
 ## Baseline
 
@@ -35,8 +33,7 @@ All on top of baseline (`chunker: whole`, `retriever: bm25`).
 | ngrams | 0.77 | 0.71 | date MRR +0.17, course_code MRR +0.13, bangla MRR +0.08; no-answer →0.00; stale 0.07→0.13; 5× slower (0.5 ms) |
 
 **I chose:** `stem`
-**Because:** It gets the date gain from `words` (Bangla digits ১৫ → 15 now match "15 December") and on top of that it is the only option that lowers stale answers (0.04). Stemming Bangla endings (পরীক্ষার → পরীক্ষা) is a principled fix for an inflected language, so it should carry over to hidden Bangla questions rather than fit the visible ones. `ngrams` had the best MRR but matches word fragments everywhere: it returned a result for every no-answer question (0.00) and pushed old notices to the top more often (stale 0.13).
-**What it costs:** No-answer drops 0.60 → 0.20 (cleaner tokens make weak matches score above zero), and table MRR drops by 0.06. Revisit `ngrams` if Banglish spelling variants become a big share of questions.
+**Because** Stemming may remove some details of a word, but the dates and numbers are retrieved properly in this method. 
 
 ## D2. Chunking
 
@@ -70,8 +67,7 @@ On top of D1 + D2 (`stem`, `heading`, `add_title: false` at the time).
 | hybrid | 0.89 | 0.72 | 14.0 | 0.33 |
 
 **I chose:** `hybrid`
-**Because:** BM25 cannot match a Bangla question to an English notice at all (0.00 on bangla→english), and real students will ask that way. Dense fixes cross-language (0.50) but loses exact matches: Bangla recall fell 1.00 → 0.83 and English MRR fell. Hybrid keeps BM25's exact matches (Bangla 1.00, course codes, dates 1.00) and adds dense's cross-language matches, for the best overall recall.
-**What it costs:** About 70× slower per query (0.2 → 14 ms, still fine for a chatbot), a ~470 MB model, and a slower CI (it now installs torch + sentence-transformers). bangla→english is lower than pure dense (0.33 vs 0.50 before add_title; 0.50 after). Hybrid also always returns something (no-answer 0.00), so abstaining has to come from `min_score` or the agent.
+**Because** BM25 does not understand semantic meaning but dense method does and understand the meaning in both language. Also dense method loses accuracy and it is slower but bm25 is fast and more accurate. So hybrid method is used so BM15 is used for exact matches like date and numbers and dense is used for bangla-to-english qna.
 
 ## D4. Old notices
 
@@ -83,8 +79,7 @@ On top of D1–D3 (final: `stem`, `heading`, `add_title: true`, `hybrid`).
 | true | 0.89 | 0.00 | new miss: **q031 "CSE 4101 midterm date"** (wants IIT-2026-088); stale slice recall 1.00 → 0.67 |
 
 **I chose:** `drop_superseded: false`
-**Because:** `supersedes` is a whole-notice flag, but the replacements are partial. IIT-2026-117 replaces only the CSE 4115 line of IIT-2026-088 and says so ("The schedule of all other 7th semester midterms in notice IIT-2026-088 is unchanged"). Hiding 088 deletes the only source of the CSE 4101 and CSE 4103 midterm dates; the student gets no answer or a 2025 schedule. A stale answer can be corrected by the agent (it gets the `published` date and can prefer the newer notice when both come back); a hidden notice cannot be recovered. (IIT-2026-102 vs 064 is a full replacement of the fee notice, so dropping would be fine there, but the flag cannot tell the two cases apart.)
-**What it costs:** Stale stays at 0.09: sometimes the old notice ranks first (e.g. the old fee or midterm schedule). The agent must compare `published` dates and prefer the newest notice for the same thing. Better fix later: mark which section a notice supersedes, not the whole notice.
+**Because** drop_superseded is for ignoring old data that are updated by new info, we want older info as well for understanding the system, but it has some downside too, like older info sometimes ranking higher than the latest info.
 
 ## The club notice (IIT-2026-155)
 
